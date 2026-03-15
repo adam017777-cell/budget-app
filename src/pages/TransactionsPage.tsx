@@ -61,8 +61,8 @@ export function TransactionsPage() {
               <SelectTrigger><SelectValue /></SelectTrigger>
               <SelectContent>
                 <SelectItem value="all">{t('transactions.allTypes')}</SelectItem>
-                <SelectItem value="expense">{t('common.expense')}</SelectItem>
-                <SelectItem value="income">{t('common.income')}</SelectItem>
+                <SelectItem value="expense" className="text-red-500">{t('common.expense')}</SelectItem>
+                <SelectItem value="income" className="text-green-500">{t('common.income')}</SelectItem>
               </SelectContent>
             </Select>
           </div>
